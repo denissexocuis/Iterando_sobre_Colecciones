@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/Generics/Genericity/pom.xml" />
+        <option value="$PROJECT_DIR$/Generics/GenericTuple/pom.xml" />
+        <option value="$PROJECT_DIR$/Generics/GenericBasics/pom.xml" />
+        <option value="$PROJECT_DIR$/Generics/BoundedByExample/pom.xml" />
+        <option value="$PROJECT_DIR$/Generics/WildCardsUseCase/pom.xml" />
+        <option value="$PROJECT_DIR$/Generics/SortVectorActivity/pom.xml" />
+        <option value="$PROJECT_DIR$/Generics/WildCardsByExample/pom.xml" />
+        <option value="$PROJECT_DIR$/Generics/GenericMethodBounded/pom.xml" />
+        <option value="$PROJECT_DIR$/Interfaces/LambdaBasics/pom.xml" />
+        <option value="$PROJECT_DIR$/Interfaces/IteratorBasics/pom.xml" />
+        <option value="$PROJECT_DIR$/Interfaces/InterfaceBasics/pom.xml" />
+        <option value="$PROJECT_DIR$/Interfaces/GenericInterfaces/pom.xml" />
+        <option value="$PROJECT_DIR$/Interfaces/CouplingDecoupling/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" project-jdk-name="openjdk-24" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>

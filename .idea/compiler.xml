@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="SortVectorActivity" />
+        <module name="Genericity" />
+        <module name="IteratorBasics" />
+        <module name="CouplingDecoupling" />
+        <module name="GenericBasics" />
+        <module name="WildCardsByExample" />
+        <module name="GenericMethodBounded" />
+        <module name="GenericInterfaces" />
+        <module name="WildCardsUseCase" />
+        <module name="LambdaBasics" />
+        <module name="GenericTuple" />
+        <module name="InterfacesBasics" />
+        <module name="BoundedByExample" />
+      </profile>
+    </annotationProcessing>
+  </component>
+</project>
